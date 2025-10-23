@@ -1,0 +1,5 @@
+{
+  "name": "AI Essay Checker",
+  "description": "An intelligent web application that uses the Gemini API to provide detailed feedback on essays. Users can paste their text and receive analysis on grammar, clarity, structure, and argumentation to improve their writing skills.",
+  "requestFramePermissions": []
+}
